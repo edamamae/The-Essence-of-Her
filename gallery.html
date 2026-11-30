@@ -10,7 +10,7 @@
 
     <link rel="icon" type="image/png" href="reading.png">
 
-    <!-- PRELOAD SAVED NIGHT MODE -->
+
     <script>
         try {
             if (localStorage.getItem("herstory_night_mode") === "true") {
@@ -78,13 +78,11 @@
 
 <body>
 
-    <!-- SCROLL PROGRESS INDICATOR -->
+
     <div id="scroll-progress"></div>
 
-    <!-- FALLING FLOWER PETALS -->
     <div class="petal-container"></div>
 
-    <!-- NAVBAR -->
     <header>
         <nav class="navbar">
 
@@ -103,8 +101,6 @@
 
         </nav>
 
-        
-        <!-- DAY / NIGHT MODE BUTTON -->
         <button
             type="button"
             class="night-toggle-btn"
@@ -117,8 +113,7 @@
             <span id="nightLabel">Night Mode</span>
 
         </button>
-
-        <!-- PREVENT NIGHT MODE BUTTON FLICKER -->
+        
         <script>
             (function () {
                 const isNight =
@@ -159,10 +154,6 @@
 
     <main>
 
-        <!-- =========================
-             GALLERY HERO
-        ========================== -->
-
         <section class="gallery-hero">
 
             <div class="gallery-hero-content">
@@ -185,11 +176,6 @@
 
         </section>
 
-
-        <!-- =========================
-             GALLERY SHOWCASE
-        ========================== -->
-
         <section class="gallery-section">
 
             <div class="gallery-heading">
@@ -206,9 +192,6 @@
                 </p>
 
             </div>
-
-
-            <!-- CATEGORY TABS -->
 
             <div class="gallery-tabs" role="tablist" aria-label="Gallery categories">
 
@@ -232,9 +215,6 @@
 
             </div>
 
-
-            <!-- ACTIVE SLIDESHOW STAGE -->
-
             <div class="gallery-stage">
 
                 <div class="gallery-slideshow">
@@ -244,9 +224,6 @@
                         aria-label="Previous photo">
                         &larr;
                     </button>
-
-
-                    <!-- INTERACTIVE POLAROID -->
 
                     <figure class="gallery-slide polaroid">
 
@@ -285,15 +262,9 @@
 
                 </div>
 
-
-                <!-- PHOTO COUNTER -->
-
                 <div class="gallery-counter">
                     <span id="galleryCounterText">01 / 05</span>
                 </div>
-
-
-                <!-- THUMBNAIL STRIP -->
 
                 <div id="galleryThumbnails"
                     class="gallery-thumbnails"
@@ -303,11 +274,6 @@
             </div>
 
         </section>
-
-
-        <!-- =========================
-             FINAL KEEPSAKE ENDING
-        ========================== -->
 
         <section class="gallery-ending">
 
@@ -345,11 +311,6 @@
 
     </main>
 
-
-    <!-- =========================
-         POLAROID IMAGE LIGHTBOX
-    ========================== -->
-
     <div class="gallery-lightbox"
         id="gallery-lightbox"
         role="dialog"
@@ -379,9 +340,6 @@
 
     </div>
 
-
-    <!-- FOOTER -->
-
     <footer>
 
         <p>
@@ -396,11 +354,6 @@
         </p>
 
     </footer>
-
-
-    <!-- =========================
-         FALLING PETALS SCRIPT
-    ========================== -->
 
     <script>
         (function () {
@@ -426,18 +379,10 @@
         })();
     </script>
 
-
-    <!-- =========================
-         GALLERY SLIDESHOW JAVASCRIPT
-    ========================== -->
-
     <script>
         (function () {
 
             const photos = [
-
-                /* HERSELF (5) */
-
                 {
                     src: "her1.jpeg",
                     alt: "Soft afternoon light in her favorite corner",
@@ -479,8 +424,6 @@
                 },
 
 
-                /* FAMILY (5) */
-
                 {
                     src: "fam1.jpeg",
                     alt: "Warm family gathering together",
@@ -520,9 +463,6 @@
                     caption: "𓆩𓁺𓆪 The steady roots that carry her through every season𓆩𓁺𓆪",
                     category: "family"
                 },
-
-
-                /* FRIENDS (5) */
 
                 {
                     src: "friends1.jpg",
@@ -776,8 +716,6 @@
         })();
     </script>
 
-
-    <!-- SHARED JAVASCRIPT FOR ALL PAGES -->
     <script src="script.js"></script>
 
 </body>
