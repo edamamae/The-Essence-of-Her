@@ -10,7 +10,6 @@
 
     <link rel="icon" type="image/png" href="reading.png">
 
-    <!-- PRELOAD SAVED NIGHT MODE -->
     <script>
         try {
             if (localStorage.getItem("herstory_night_mode") === "true") {
@@ -97,13 +96,10 @@
 
 <body>
 
-    <!-- SCROLL PROGRESS INDICATOR -->
     <div id="scroll-progress"></div>
 
-    <!-- FALLING FLOWERS -->
     <div class="petal-container"></div>
 
-    <!-- NAVBAR -->
     <header>
         <nav class="navbar">
 
@@ -120,8 +116,6 @@
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
 
-            
-            <!-- DAY / NIGHT MODE BUTTON -->
             <button type="button"
                 class="night-toggle-btn"
                 id="nightToggleBtn"
@@ -133,7 +127,6 @@
 
             </button>
 
-            <!-- PREVENT NIGHT MODE BUTTON FLICKER -->
             <script>
                 (function () {
                     const isNight =
@@ -175,7 +168,6 @@
 
     <main>
 
-        <!-- FAMILY HERO -->
         <section class="family-hero">
 
             <div class="family-hero-content">
@@ -206,7 +198,6 @@
 
         </section>
 
-        <!-- FAMILY MEMBERS -->
         <section class="family-members-section">
 
             <div class="family-members-heading">
@@ -225,7 +216,6 @@
 
             <div class="family-members-grid">
 
-                <!-- FELICIA AND HER PARENTS -->
                 <div class="family-member-card">
 
                     <div class="family-member-image">
@@ -254,7 +244,6 @@
 
                 </div>
 
-                <!-- THE WHOLE FAMILY -->
                 <div class="family-member-card">
 
                     <div class="family-member-image">
@@ -288,7 +277,6 @@
 
         </section>
 
-        <!-- FAMILY MEMORIES -->
         <section class="family-memories">
 
             <div class="family-memories-content">
@@ -330,7 +318,6 @@
 
         </section>
 
-        <!-- CLOSING -->
         <section class="family-closing">
 
             <div class="family-closing-content">
@@ -364,7 +351,6 @@
 
     </main>
 
-    <!-- SHARED JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
