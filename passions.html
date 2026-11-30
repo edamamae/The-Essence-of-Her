@@ -10,7 +10,6 @@
 
     <link rel="icon" type="image/png" href="reading.png">
 
-    <!-- PRELOAD SAVED NIGHT MODE -->
     <script>
         try {
             if (localStorage.getItem("herstory_night_mode") === "true") {
@@ -78,13 +77,10 @@
 
 <body>
 
-    <!-- SCROLL PROGRESS INDICATOR -->
     <div id="scroll-progress"></div>
 
-    <!-- FALLING FLOWER PETALS -->
     <div class="petal-container"></div>
 
-    <!-- NAVBAR -->
     <header>
 
         <nav class="navbar">
@@ -102,8 +98,6 @@
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
 
-            
-            <!-- DAY / NIGHT MODE BUTTON -->
             <button type="button"
                 class="night-toggle-btn"
                 id="nightToggleBtn"
@@ -115,7 +109,6 @@
 
             </button>
 
-            <!-- PREVENT NIGHT MODE BUTTON FLICKER -->
             <script>
                 (function () {
                     const isNight =
@@ -157,8 +150,7 @@
     </header>
 
     <main>
-
-        <!-- PASSION HERO -->
+        
         <section class="passion-hero">
 
             <div class="passion-hero-content">
@@ -183,7 +175,6 @@
 
         </section>
 
-        <!-- INTRODUCTION -->
         <section class="passion-introduction">
 
             <div class="passion-introduction-content">
@@ -214,7 +205,6 @@
 
         </section>
 
-        <!-- READING -->
         <section class="passion-section">
 
             <div class="passion-card">
@@ -257,8 +247,7 @@
             </div>
 
         </section>
-
-        <!-- COOKING -->
+        
         <section class="passion-section passion-alternate">
 
             <div class="passion-card">
@@ -302,8 +291,7 @@
             </div>
 
         </section>
-
-        <!-- MUSIC -->
+        
         <section class="passion-section">
 
             <div class="passion-card">
@@ -345,8 +333,7 @@
             </div>
 
         </section>
-
-        <!-- CLOSING -->
+        
         <section class="passion-closing">
 
             <div class="passion-closing-content">
@@ -378,7 +365,6 @@
 
     </main>
 
-    <!-- SHARED JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
